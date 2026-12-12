@@ -1,0 +1,6 @@
+<table directory="assets">
+	<texture path="hudnum/hp"/>
+	<texture path="guis/textures/hudnum/hp"/>
+	<texture path="hudnum/ap"/>
+	<texture path="guis/textures/hudnum/ap"/>
+</table>

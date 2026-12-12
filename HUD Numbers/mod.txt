@@ -1,0 +1,11 @@
+{
+	"name" : "HUD Numbers",
+	"description" : "在血量/护甲圆盘上显示具体数字（适配 VanillaHUD Plus 香草 HUD）",
+	"author" : "小鱼",
+	"version" : "1.2.0",
+	"blt_version" : 2,
+	"priority" : 0,
+	"hooks" : [
+		{ "hook_id" : "lib/managers/hudmanager", "script_path" : "hudnumbers.lua" }
+	]
+}
