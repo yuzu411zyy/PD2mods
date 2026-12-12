@@ -1,0 +1,4 @@
+{
+    "menu_jukebox_shall_never_surrender" : "Shall Never Surrender",
+    "menu_jukebox_screen_shall_never_surrender" : "Devil May Cry 4 - Nero"
+}

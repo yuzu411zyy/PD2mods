@@ -1,0 +1,9 @@
+<table name="Shall Never Surrender">
+    <Localization directory="loc" default="en.txt"/>
+    <HeistMusic id="shall_never_surrender" directory="sounds">
+        <event name="setup"        source="setup.ogg"/>
+        <event name="anticipation" source="anticipation.ogg"/>
+        <event name="assault"      source="assault.ogg" alt_source="alt_assault.ogg" alt_chance="0.2" allow_switch="false"/>
+        <event name="control"      source="control.ogg"/>
+    </HeistMusic>
+</table>
